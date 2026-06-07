@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Card</title>
+
+<link rel="stylesheet" href="style.css">
+    <link rel="icon" href="dila.jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HALAMAN 1 -->
+<div id="page1" class="page">
+
+    <!-- Manual play fallback (shown if autoplay is blocked) -->
+    <button id="manualPlay" class="manual-play hidden">Putar Musik</button>
+
+    <div class="surprise-card">
+
+        <div class="lock-icon">🔒</div>
+
+        <h2>Kejutan Menanti!</h2>
+
+        <p>Masukkan kata sandi untuk membuka ucapan ulang tahun.</p>
+
+        <input
+            type="password"
+            id="password"
+            maxlength="4"
+            placeholder="••••"
+        >
+
+        <button id="unlockBtn">
+            Buka Kejutan ✨
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+</div>
+
+<!-- HALAMAN 2 -->
+    <audio id="bgAudio" src="03%20Bruno%20Mars%20-%20Count%20On%20Me.mp3" preload="auto" loop></audio>
+<div id="page2" class="page hidden">
+
+    <div class="card">
+
+        <div class="image-box">
+            <img src="dila.jpeg" alt="Cake">
+        </div>
+
+        <div class="badge">✨ HARI ISTIMEWA</div>
+
+        <h2>Selamat Ulang Tahun!</h2>
+
+        <div class="message">
+            <p>
+                kalau kata pak sapardi katanya bulan juni itu
+                indah karena tidak ada hujan lebih tabah dari bulan juni
+                ternyata kata pak sapardi itu salah yah
+                ternyata bulan juni itu indah karena hari kelahiran kamu
+            </p>
+        </div>
+
+        <p class="footer">
+            Dibuat dengan orang asing yang sedang gabut di bulan juni
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

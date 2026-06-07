@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: #ffe4f0;
+}
+
+/* PAGE */
+.page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.hidden{
+    display:none;
+}
+
+/* PAGE 1 */
+#page1 {
+    background: #ffe4f0;
+}
+
+.card{
+    max-width:550px;
+    width:100%;
+    text-align:center;
+}
+
+.image-box{
+    background:white;
+    padding:15px;
+    border-radius:35px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.image-box img{
+    width:100%;
+    border-radius:25px;
+}
+
+.badge{
+    display:inline-block;
+    margin-top:30px;
+    background:#f8b4d6;
+    color:#6c5b00;
+    padding:10px 25px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+.card h2{
+    margin:20px 0;
+    color:#c2187a;
+    font-weight:500;
+}
+
+.message{
+    background:white;
+    margin-top:20px;
+    border-radius:30px;
+    padding:40px 30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.message p{
+    font-size:22px;
+    line-height:1.8;
+    color:#513847;
+}
+
+.message button{
+    margin-top:35px;
+    border:none;
+    background:#c2187a;
+    color:white;
+    padding:18px 45px;
+    border-radius:50px;
+    font-size:24px;
+    cursor:pointer;
+    box-shadow:0 8px 15px rgba(0,0,0,.15);
+}
+
+.footer{
+    margin-top:35px;
+    color:#b7b0b0;
+    font-style:italic;
+    font-weight:600;
+}
+
+/* PAGE 2 */
+#page2{
+    background:linear-gradient(
+        to bottom,
+        #fff0f8,
+        #ffd1e8
+    );
+}
+
+.surprise-card{
+    width:100%;
+    max-width:600px;
+    background:#ffe4f8;
+    border-radius:40px;
+    text-align:center;
+    padding:50px 30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.lock-icon{
+    width:120px;
+    height:120px;
+    margin:auto;
+    border-radius:50%;
+    border:8px solid #f5e8ee;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:50px;
+}
+
+.surprise-card h2{
+    color:#c2187a;
+    margin-top:30px;
+    font-weight:500;
+}
+
+.surprise-card p{
+    margin-top:10px;
+    color:#563a4a;
+    font-size:20px;
+}
+
+#password{
+    margin-top:35px;
+    width:80%;
+    padding:20px;
+    border-radius:50px;
+    border:5px solid #efbfd5;
+    text-align:center;
+    font-size:30px;
+    letter-spacing:15px;
+}
+
+.surprise-card button{
+    margin-top:30px;
+    border:none;
+    background:#c2187a;
+    color:white;
+    padding:18px 50px;
+    border-radius:50px;
+    font-size:24px;
+    cursor:pointer;
+    box-shadow:0 8px 15px rgba(0,0,0,.15);
+}
+
+#error{
+    margin-top:15px;
+    color:red;
+}
+
+/* Manual play button */
+.manual-play{
+    position:fixed;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:28px;
+    background:#ff7fb2;
+    color:#fff;
+    border:none;
+    padding:12px 22px;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    z-index:999;
+}
